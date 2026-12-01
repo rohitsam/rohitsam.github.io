@@ -1,275 +1,819 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="My personal website" content="">
-    <meta name="Rohith Samineni" content="">
-    <link rel="shortcut icon" href="../../docs-assets/ico/favicon.png">
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Rohith Samineni — Firmware, IoT &amp; EV Charging</title>
+    <meta
+      name="description"
+      content="Rohith Samineni — Senior Firmware Engineer &amp; Embedded Architect based in Bengaluru. Head of Firmware at Kazam EV Tech, Executive M.Tech in E-Mobility at IIT Madras (2025–), creator of Beyond Breadboard (@samineni100)."
+    />
+    <meta name="author" content="Rohith Samineni" />
 
-    <title>RohitSam </title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
 
-    <!-- Bootstrap core CSS -->
-    <link href="assets/css/bootstrap.css" rel="stylesheet">
-
-
-    <!-- Custom styles for this template -->
-    <link href="assets/css/main.css" rel="stylesheet">
-
-    <script src="https://code.jquery.com/jquery-1.10.2.min.js"></script>
-    <script src="assets/js/hover.zoom.js"></script>
-    <script src="assets/js/hover.zoom.conf.js"></script>
-
-    <!-- HTML5 shim and Respond.js IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 9]>
-      <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-      <script src="https://oss.maxcdn.com/libs/respond.js/1.3.0/respond.min.js"></script>
-    <![endif]-->
+    <link rel="stylesheet" href="assets/css/portfolio.css" />
   </head>
 
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
 
-    <!-- Static navbar -->
-    <div class="navbar navbar-inverse navbar-static-top">
-      <div class="container">
-        <div class="navbar-header">
-          <button type="button" class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-            <span class="icon-bar"></span>
-          </button>
-          <a class="navbar-brand" href="index.html">Rohith <br>Samineni</a>
-        </div>
-		
-        <div class="navbar-collapse collapse">
-          <ul class="nav navbar-nav navbar-right">
-            
-            <li><a href="#one">About</a></li>
-			<li><a href="#three">Projects</a></li>
-			<li><a href="#two">Publications</a></li>
-            <li><a href="http://rohit1322.blogspot.in/" target="_blank">Blog</a></li>			
-			<li><a href="assets/CV_Rohith Samineni.pdf"><i class="fa fa-file-pdf-o" aria-hidden="true"></i>
-</a></li>
-            <li><a href="#footer">Contact</a></li>
-          </ul>
-        </div><!--/.nav-collapse -->
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="site-id" href="#top">
+          Rohith Samineni
+          <span>Bengaluru, IN</span>
+        </a>
+
+        <button
+          id="nav-toggle"
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="nav-menu"
+        >
+          Menu
+        </button>
+
+        <nav id="nav-menu" class="nav-menu" aria-label="Primary">
+          <a href="#ev-charging">EV Charging</a>
+          <a href="#experience">Experience</a>
+          <a href="#stack">Stack</a>
+          <a href="#projects">Projects</a>
+          <a href="#youtube">YouTube</a>
+          <a href="#research">Research</a>
+          <a href="#contact">Contact</a>
+          <a
+            class="nav-cv"
+            href="assets/Rohith%20Samineni%20-%20Senior%20Firmware%20Engineer%20Resume.pdf"
+            target="_blank"
+            rel="noopener"
+          >
+            CV.pdf
+          </a>
+        </nav>
       </div>
-    </div>
+    </header>
 
-	<!-- +++++ Welcome Section +++++ -->
-	<div id="one">
-	<div id="ww">
-	    <div class="container">
-			<div class="row">
-				<div class="col-lg-8 col-lg-offset-2 centered">
-					<img src="assets/img/user.png" alt="Stanley">
-					<h1>Hello!</h1>
-					<p>I am Rohith Samineni and I like computers. <br>
-                       From very young age, I was always facinated about how things works, whether its my dad's car or the T.V. remote on which my sister and I used to fight<br>
-                       My this inclination toward technology made me pursue engineering as my career<br>
-					   Currently, I am enjoying my life as prefinal year B.Tech student with majors in<br>
-					   Electronics and Communication Engineering.<br>
-					   and currently I am looking for a full time career oportunity in the same field. </p>
-				
-				</div><!-- /col-lg-8 -->
-			</div><!-- /row -->
-	    </div> <!-- /container -->
-	</div><!-- /ww -->
-	</div>
-	                            <section id="two">
-								<div class="container pt">
-								<h3>Things I Can Do</h3>
-								<div class="row mt centered">	
-								
-									
-									  
-									   <div class="col-lg-4">
-									    <span class="glyphicons glyphicons-laptop"></span>
-										  <span class="fa-stack fa-lg">
-											<i class="fa fa-circle fa-stack-2x" aria-hidden="true" ></i>
-											<i class="fa fa-terminal fa-stack-1x fa-inverse aria-hidden="true" "></i>
-						                 </span>
-										
-								      
-                                           
-                                        
-									   <ul>
-										<li>Python</li>
-										<li>C<br></li>
-										<li>C++<br></li>
-										<li>MATLAB<br></li>
-										<li>HTML<br></li>
-										<li >Javascript<br></li>										
-										</ul>
-										
-										</div>
-										
-										<div class="col-lg-4">
-										 <span class="fa-stack fa-lg">
-											<i class="fa fa-square fa-stack-2x " aria-hidden="true" ></i>
-											<i class="fa fa-microchip fa-stack-1x fa-inverse" aria-hidden="true" ></i>
-						                 </span>
-										
-										<ul>
-										<li>RASPBERRY-PI</li>
-										<li>AT-MEGA328</li>
-										<li>ARM-CORTEX</li>
-										<li>PIC16XXXX</li>
-										<li>AT-MEGA328</li>
-										
-										</ul>
-										</div>
-										
-										<div class="col-lg-4">
-										 <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-laptop fa-stack-1x fa-inverse"></i>
-                                </span>
-										
-										<ul>
-										<li>Keil uvision</li>
-										<li>Jupyter Notebook</li>
-										<li>LT Spice[simulating analog circuits]</li>
-										<li>MATLAB</li>
-										
-										</ul>
-										</div>
-										</div>
-										
-									
-								</div>
-								
-							    </section>
-	
-	
-	<!-- +++++ Projects Section +++++ -->
-	<div id="three">
-	<div id="ww">
-	<div class="container pt">
-	
-		<div class="row mt centered">
-<div class="col-lg-6 col-lg-offset-3 centered">
-				<h3>MY WORK</h3>
-				
-			</div>		
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html#one"><img class="img-responsive" src="assets/img/portfolio/microcontroller.JPG" alt="" /></a>
-				<p>EMBEDED_SYSTEM</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html#four"><img class="img-responsive" src="assets/img/portfolio/demo2.gif" alt="" /></a>
-				<p>CRASH_BIRD</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html#three"><img class="img-responsive" src="assets/img/portfolio/chromeext.jpg" alt="" /></a>
-				<p>CHROME_EXT</p>
-			</div>
-		</div><!-- /row -->
-		<div class="row mt centered">	
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html"><img class="img-responsive" src="assets/img/portfolio/simple-pcb.JPG" alt="" /></a>
-				<p>PCB_DESIGN</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html#five"><img class="img-responsive" src="assets/img/portfolio/drone.jpg" alt="" /></a>
-				<p>QUAD_COPTER</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html"><img class="img-responsive" src="assets/img/portfolio/opencv-python.png" alt="" /></a>
-				<p>INTRUSION_DETECT</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html"><img class="img-responsive" src="assets/img/portfolio/Struct_.png" alt="" /></a>
-				<p>STRUCT_HEALTH</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="blog.html"><img class="img-responsive" src="assets/img/portfolio/tft_lcd.png" alt="" /></a>
-				<p>TFT_LCD_DRIVERS_FOR PIC</p>
-			</div>
-			<div class="col-lg-4">
-				<a class="zoom green" href="https://www.youtube.com/channel/UCqflN2uvJCbb6zE8QH88KNQ"><img class="img-responsive" src="assets/img/portfolio/bbb.gif" alt="" /></a>
-				<p>BEYOND BREAD BOARD</p>
-			</div>
-		</div><!-- /row -->
-	</div><!-- /container -->
-	<div class="container pt">
-	</div>
-	</div>
-	</div>
-	<div id="white">
-	<div class="container pt">
-	<div class="row">
-	<a href=""><h2>Current Projects<h2></a>
-	                
-	                <ul>
-					
-		            <li>
-						<a href="">Self-Driving Car</a>
+    <main id="main">
+      <!-- Intro -->
+      <section id="top" class="intro">
+        <div class="container intro-grid">
+          <div>
+            <div class="intro-kicker">
+              <span>Head of Firmware @ Kazam EV Tech</span>
+              <span>Exec. M.Tech E-Mobility, IIT Madras (2025–)</span>
+            </div>
+
+            <h1>Firmware engineer building IoT and EV charging systems from schematic to certification.</h1>
+
+            <p class="intro-bio">
+              I'm Rohith Samineni. For the past 8+ years I've worked across bare-metal microcontrollers, Embedded Linux,
+              RTOS, and industrial IoT—owning hardware bring-up, low-level drivers, FOTA pipelines, and automated
+              production validation.
+            </p>
+            <p class="intro-bio">
+              Since 2021 I've been part of the founding team at <strong>Kazam EV Tech</strong> in Bengaluru, leading
+              firmware across EV charging product lines from initial board co-design through factory QC and standards
+              compliance. I'm currently pursuing an <strong>Executive M.Tech in E-Mobility at IIT Madras</strong>
+              (2025–Present) and run the electronics YouTube channel
+              <a href="https://www.youtube.com/@samineni100" target="_blank" rel="noopener">Beyond Breadboard</a>.
+            </p>
+
+            <div class="intro-links">
+              <a
+                class="btn-ink"
+                href="assets/Rohith%20Samineni%20-%20Senior%20Firmware%20Engineer%20Resume.pdf"
+                target="_blank"
+                rel="noopener"
+              >
+                Download Resume (PDF)
+              </a>
+              <a href="https://www.youtube.com/@samineni100" target="_blank" rel="noopener">YouTube (@samineni100)</a>
+              <a href="https://github.com/rohitsam" target="_blank" rel="noopener">GitHub</a>
+              <a href="https://www.linkedin.com/in/rohitsam" target="_blank" rel="noopener">LinkedIn</a>
+            </div>
+          </div>
+
+          <figure class="portrait-box">
+            <img src="assets/img/rohit.jpg" alt="Rohith Samineni" />
+            <figcaption class="portrait-caption">
+              Rohith Samineni<br />
+              Firmware &amp; Embedded Architect
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- EV Charging: Design to Certification -->
+      <section id="ev-charging" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>EV Charging</h2>
+            <p>How I take charging hardware from first PCB bring-up to certified field deployment.</p>
+          </div>
+
+          <div>
+            <p class="lead-note">
+              Shipping an EV charger means owning the messy boundary where schematics, power electronics, noisy buses,
+              cloud protocols, factory QA, and certification requirements meet. Below is the lifecycle I work across:
+            </p>
+
+            <div class="lifecycle-table">
+              <div class="lifecycle-tabs" role="tablist" aria-label="EV Charging Engineering Lifecycle">
+                <button class="lc-tab active" type="button" role="tab" aria-selected="true" data-stage="codesign">
+                  <span class="lc-tab-num">01</span>
+                  <span class="lc-tab-title">Co-Design</span>
+                </button>
+                <button class="lc-tab" type="button" role="tab" aria-selected="false" data-stage="firmware">
+                  <span class="lc-tab-num">02</span>
+                  <span class="lc-tab-title">Firmware</span>
+                </button>
+                <button class="lc-tab" type="button" role="tab" aria-selected="false" data-stage="telemetry">
+                  <span class="lc-tab-num">03</span>
+                  <span class="lc-tab-title">IoT &amp; FOTA</span>
+                </button>
+                <button class="lc-tab" type="button" role="tab" aria-selected="false" data-stage="qc">
+                  <span class="lc-tab-num">04</span>
+                  <span class="lc-tab-title">Auto QC</span>
+                </button>
+                <button class="lc-tab" type="button" role="tab" aria-selected="false" data-stage="cert">
+                  <span class="lc-tab-num">05</span>
+                  <span class="lc-tab-title">Certification</span>
+                </button>
+              </div>
+
+              <div class="lc-panel" aria-live="polite">
+                <div class="lc-panel-head">
+                  <h3 id="lc-title">Hardware / Firmware Co-Design &amp; Bring-Up</h3>
+                  <span id="lc-tag" class="lc-panel-tag">Phase 01 — Bench &amp; Schematic</span>
+                </div>
+                <p id="lc-summary" class="lc-summary"></p>
+
+                <div class="lc-specs">
+                  <div>
+                    <div class="lc-spec-label">Targets &amp; Tooling</div>
+                    <div id="lc-targets" class="lc-spec-val"></div>
+                  </div>
+                  <div>
+                    <div class="lc-spec-label">Buses &amp; Mechanisms</div>
+                    <div id="lc-interfaces" class="lc-spec-val"></div>
+                  </div>
+                  <div>
+                    <div class="lc-spec-label">Deliverable</div>
+                    <div id="lc-output" class="lc-spec-val"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="iitm-callout">
+              <strong>IIT Madras — Executive M.Tech in E-Mobility (2025 – Present):</strong> Bridging production EV
+              charging firmware with formal graduate coursework in electric vehicle powertrains, battery systems, and
+              charging infrastructure.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Experience -->
+      <section id="experience" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>Experience</h2>
+            <p>8+ years across EV charging, industrial IoT startups, and embedded systems engineering.</p>
+          </div>
+
+          <div class="exp-list">
+            <article class="exp-item">
+              <div class="exp-top">
+                <div>
+                  <h3>Head of Firmware | Founding Team Member</h3>
+                  <div class="exp-company">Kazam EV Tech Pvt. Ltd. — Bengaluru</div>
+                </div>
+                <div class="exp-dates">Apr 2021 – Present</div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Platform Architecture &amp; Release De-risking:</strong> Architected scalable, fault-tolerant
+                  firmware across multiple EV charging product lines, owning end-to-end system integration, release
+                  validation, and compliance with evolving charging standards.
+                </li>
+                <li>
+                  <strong>Validation &amp; Test Automation:</strong> Designed and deployed automated Quality Control (QC)
+                  and production validation frameworks, cutting manual testing overhead and speeding up hardware/firmware
+                  releases.
+                </li>
+                <li>
+                  <strong>Root-Cause Debugging &amp; Triage:</strong> Primary technical escalation point for complex
+                  hardware-firmware interface issues, driving systematic root-cause analysis across field deployments.
+                </li>
+                <li>
+                  <strong>Team Leadership &amp; Mentorship:</strong> Led and mentored the firmware development and
+                  testing team alongside hardware and product stakeholders.
+                </li>
+              </ul>
+            </article>
+
+            <article
+              id="ragno-shell"
+              class="exp-item exp-ragno"
+              tabindex="0"
+              role="region"
+              aria-roledescription="carousel"
+              aria-label="Ragno Electronics experience and 0 to 1 build story"
+            >
+              <div class="exp-top">
+                <div>
+                  <h3>Embedded Lead &amp; Co-Founder</h3>
+                  <div class="exp-company">Ragno Electronics Pvt. Ltd. — Bengaluru</div>
+                </div>
+                <div class="exp-ragno-right">
+                  <div class="exp-dates">Aug 2019 – Apr 2021</div>
+                  <div class="ragno-inline-bar">
+                    <span id="ragno-counter" class="ragno-counter">Overview</span>
+                    <div class="ragno-controls">
+                      <button
+                        id="ragno-prev"
+                        class="ragno-btn"
+                        type="button"
+                        aria-label="Previous Ragno slide"
+                      >
+                        &lt;
+                      </button>
+                      <button
+                        id="ragno-next"
+                        class="ragno-btn"
+                        type="button"
+                        aria-label="Next Ragno slide"
+                      >
+                        &gt;
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="ragno-hint-line">
+                Swipe sideways, click <kbd>&gt;</kbd>, or press <kbd>&gt;</kbd> key to walk through the 0→1 build story
+              </div>
+
+              <div id="ragno-track" class="ragno-track ragno-track-inline">
+                <article class="ragno-card ragno-card-overview is-active" data-step="0" data-label="Overview">
+                  <ul class="exp-bullets">
+                    <li>
+                      <strong>End-to-End System Ownership:</strong> Directed full-lifecycle product development across
+                      hardware bring-up, low-level firmware, and backend software for industrial IoT applications.
                     </li>
-                    						
-					</ul>
-		        
-	</div>
-	</div>
-	</div>
-	<section id="two">
-    <div id="ww">
-	<div class="container">
-	<h2>PUBLICATIONS<h2>
-	<ul>
-	<li class="fa fa-paper-plane-o"><a href="work01.html#one"> Performance Enhancement and IoT Based Monitoring for Smart Home </a> </li>
-	<li class="fa fa-paper-plane-o"><a href="work01.html#two"> Data Analytics based Driver Assistance System in Vehicular Ad-Hoc Networks </a> </li>
-	<li class="fa fa-paper-plane-o"><a href="work01.html#three"> Machine Learning Based Cloud Integrated Farming</a> </li>
-	</ul>
-	</div>
-	</div>
-	</section>
-	
-	<!-- +++++ Footer Section +++++ -->
-	
-	<div id="footer">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-4">
-					<h4>Contact Me</h4>
-					<p>	rohit7svp@gmail.com<br/>
-						+91 7737292776<br/>
-						
-					</p>
-				</div><!-- /col-lg-4 -->
-				
-				<div class="col-lg-4">
-					<h4>My Links</h4>
-					<p>
-					 <a href="https://www.facebook.com/rohith.samineni">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-facebook fa-stack-1x fa-inverse"></i>
-                                </span>
-                            </a>
-						<a href="https://www.github.com/rohitsam">
-                                <span class="fa-stack fa-lg">
-                                    <i class="fa fa-circle fa-stack-2x"></i>
-                                    <i class="fa fa-github fa-stack-1x fa-inverse"></i>
-						
-					</p>
-				</div><!-- /col-lg-4 -->
-				
-				<!-- /col-lg-4 -->
-			
-			</div>
-		
-		</div>
-	</div>
-	
+                    <li>
+                      <strong>Infrastructure &amp; Telemetry Validation:</strong> Architected and maintained a LoRaWAN
+                      server infrastructure, validating end-to-end data integrity, concurrency, and reliability at scale.
+                    </li>
+                    <li>
+                      <strong>Hardware/Firmware Co-Design:</strong> Handled component selection, hardware validation, and
+                      enclosure selection for mechanical, thermal, and RF integration.
+                    </li>
+                  </ul>
+                  <div class="ragno-overview-foot">
+                    <span>Slide 00 — Experience Summary</span>
+                    <span>Swipe right or press &gt; for Logo → Install →</span>
+                  </div>
+                </article>
 
-    <!-- Bootstrap core JavaScript
-    ================================================== -->
-    <!-- Placed at the end of the document so the pages load faster -->
-    <script src="assets/js/bootstrap.min.js"></script>
-	
-    <script src="https://use.fontawesome.com/6e704eb61f.js"></script>
+                <article class="ragno-card" data-step="1" data-label="01 / 07">
+                  <div class="ragno-card-media is-logo">
+                    <img
+                      src="assets/img/ragno/ragno-logo.png"
+                      alt="Ragno Electronics Pvt. Ltd. official logo"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 01 — LOGO &amp; FOUNDING</div>
+                      <h4>Starting from a brand mark in Electronic City</h4>
+                      <p>
+                        Co-founded Ragno Electronics Pvt. Ltd. in Electronic City, Bengaluru (Aug 2019) to build
+                        industrial IoT products on LoRaWAN (865–867 MHz)—spanning smart energy metering, people
+                        counters, and retrofittable RAUTO switch controllers.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Ragno Electronics Pvt. Ltd. • Bengaluru • Est. Aug 2019</div>
+                  </div>
+                </article>
 
+                <article class="ragno-card" data-step="2" data-label="02 / 07">
+                  <div class="ragno-card-media is-contain">
+                    <img
+                      src="assets/img/ragno/board-cad.png"
+                      alt="Custom Ragno PCB CAD layout with STM32 MCU, LoRa module footprint, and debug header"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 02 — ARCHITECTURE &amp; PCB</div>
+                      <h4>Architecting hardware, firmware &amp; LoRaWAN stack</h4>
+                      <p>
+                        Designed custom STM32 + LoRaWAN / ESP32 boards with SWD/UART debug headers, AC switch-state
+                        sensing, and AES-128 encrypted uplinks—paired with a self-hosted ChirpStack network server on
+                        Ubuntu/GCP and Node-RED telemetry flows.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Stack: STM32 • TarangMini LoRaWAN • ChirpStack • Node-RED</div>
+                  </div>
+                </article>
+
+                <article class="ragno-card" data-step="3" data-label="03 / 07">
+                  <div class="ragno-card-media">
+                    <img
+                      src="assets/img/ragno/bench-soldering.jpeg"
+                      alt="Hand-soldered Ragno 4-channel AC SSR TRIAC board on the bench"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 03 — PROCUREMENT &amp; SOLDERING</div>
+                      <h4>BOM costing, gateway POs &amp; bench soldering</h4>
+                      <p>
+                        Owned the full BOM down to 0603 passives, AMS1117-3.3V regulators, MOC3041 optocouplers, and
+                        BTA16 TRIACs, raised vendor purchase orders for Dragino LPS8 gateways, and hand-soldered the
+                        early 4-channel AC boards on the bench.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Bench: 4-Ch Opto-TRIAC SSR • 5V/500mA SMPS • Hand Assembly</div>
+                  </div>
+                </article>
+
+                <article class="ragno-card" data-step="4" data-label="04 / 07">
+                  <div class="ragno-card-media">
+                    <img
+                      src="assets/img/ragno/lorawan-rs485-pcb.jpeg"
+                      alt="Populated Ragno LoRaWAN RS485 DataLogger PCB with helical antenna"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 04 — RS485 &amp; WIFI NODES</div>
+                      <h4>Populated LoRaWAN-RS485 &amp; ESP32 dataloggers</h4>
+                      <p>
+                        Brought up custom ragno-silkscreened PCBs across both TarangMini SM20LR03 LoRaWAN nodes and
+                        ESP32 Wi-Fi variants—validating industrial RS485/Modbus telemetry, 5V analog/IO inputs, and
+                        helical antenna RF links.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Nodes: LoRaWAN RS485-DataLogger • ESP-32S Wi-Fi Variant</div>
+                  </div>
+                </article>
+
+                <article class="ragno-card" data-step="5" data-label="05 / 07">
+                  <div class="ragno-card-media is-contain">
+                    <img
+                      src="assets/img/ragno/enclosure-final.png"
+                      alt="3D CAD render of Ragno enclosure with embossed logo, status LEDs, and terminal cutout"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 05 — MECHANICAL ENCLOSURES</div>
+                      <h4>From Fusion 360 enclosure CAD to physical fit</h4>
+                      <p>
+                        Modeled custom 3D enclosures and laser-cut acrylic covers to balance mains isolation, thermal
+                        dissipation, helical antenna clearance, and QR DevEUI labeling—taking designs straight from
+                        STEP files to fitment checks.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Mechanical: Fusion 360 • STEP Assemblies • Laser-Cut Acrylic</div>
+                  </div>
+                </article>
+
+                <article class="ragno-card" data-step="6" data-label="06 / 07">
+                  <div class="ragno-card-media">
+                    <img
+                      src="assets/img/ragno/batch-units.jpeg"
+                      alt="Batch of six assembled RAUTO 4-channel SSR LoRaWAN controllers on the bench"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 06 — TEAM &amp; BATCH BUILDS</div>
+                      <h4>Building the team &amp; shipping small batches</h4>
+                      <p>
+                        Scaled beyond solo bench prototypes by hiring and mentoring embedded and backend engineers—turning
+                        individual hand-soldered boards into repeatable batches of labeled, tested RAUTO-4 units
+                        (450 W/channel, 1800 W total).
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Production: RAUTO-4 Batch Assembly • DevEUI Provisioning</div>
+                  </div>
+                </article>
+
+                <article class="ragno-card" data-step="7" data-label="07 / 07">
+                  <div class="ragno-card-media">
+                    <img
+                      src="assets/img/ragno/4channel-install.jpeg"
+                      alt="Hands wiring a RAUTO Ragno Electronics unit into a live wall switchbox"
+                    />
+                  </div>
+                  <div class="ragno-card-body">
+                    <div>
+                      <div class="ragno-step-tag">CHAPTER 07 — FIRST PRODUCT INSTALLATION</div>
+                      <h4>Wiring RAUTO-4 into a live wall switchboard</h4>
+                      <p>
+                        Installed the first field units behind existing wall switchplates—preserving physical manual
+                        wall switches with live state detection while bringing remote LoRaWAN control and telemetry
+                        online on site.
+                      </p>
+                    </div>
+                    <div class="ragno-card-specs">Field Install: RAUTO | DEV EUI 366DE88704242BDA • Live Site</div>
+                  </div>
+                </article>
+              </div>
+
+              <div class="ragno-index ragno-index-inline" role="tablist" aria-label="Jump to Ragno chapter">
+                <button class="ragno-jump active" type="button" data-step="0">Summary</button>
+                <button class="ragno-jump" type="button" data-step="1">01 Logo</button>
+                <button class="ragno-jump" type="button" data-step="2">02 Arch</button>
+                <button class="ragno-jump" type="button" data-step="3">03 Solder</button>
+                <button class="ragno-jump" type="button" data-step="4">04 Nodes</button>
+                <button class="ragno-jump" type="button" data-step="5">05 Enclosure</button>
+                <button class="ragno-jump" type="button" data-step="6">06 Team</button>
+                <button class="ragno-jump" type="button" data-step="7">07 Install</button>
+              </div>
+            </article>
+
+            <article class="exp-item">
+              <div class="exp-top">
+                <div>
+                  <h3>Embedded Systems Engineer</h3>
+                  <div class="exp-company">Ahoy Systems Pvt. Ltd. — Gurugram</div>
+                </div>
+                <div class="exp-dates">Jun 2018 – Dec 2019</div>
+              </div>
+              <ul class="exp-bullets">
+                <li>
+                  <strong>Board Bring-Up &amp; Low-Level Drivers:</strong> Executed early hardware bring-up and wrote
+                  SPI, I2C, and UART peripheral drivers across microcontroller and embedded platforms (Intern Jun–Dec
+                  2018; promoted Dec 2018).
+                </li>
+                <li>
+                  <strong>System Debugging &amp; Validation:</strong> Built and debugged hardware/software prototypes
+                  and PoCs for enterprise clients, resolving low-level interface and router/network issues.
+                </li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Technical Stack Datasheet -->
+      <section id="stack" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>Technical Stack</h2>
+            <p>Languages, kernels, MCUs, buses, and lab instrumentation.</p>
+          </div>
+
+          <table class="spec-table" aria-label="Technical Skills Datasheet">
+            <tbody>
+              <tr>
+                <th scope="row">Languages &amp; Scripting</th>
+                <td>C, Python, Shell Scripting, JavaScript, P5.js</td>
+              </tr>
+              <tr>
+                <th scope="row">OS &amp; Systems</th>
+                <td>Embedded Linux, RTOS, Multi-threading, Interrupt Handling, Memory Management, FOTA Systems</td>
+              </tr>
+              <tr>
+                <th scope="row">SoCs &amp; MCUs</th>
+                <td>ARM Cortex-M/A, STM32, ESP32, ESP8266, BeagleBone, Raspberry Pi, PIC18</td>
+              </tr>
+              <tr>
+                <th scope="row">Interfaces &amp; Protocols</th>
+                <td>CAN, RS485, SPI, I2C, UART, GPIO, LoRaWAN, MQTT / EMQX, Wi-Fi, Bluetooth, GSM</td>
+              </tr>
+              <tr>
+                <th scope="row">Validation &amp; Tooling</th>
+                <td>Automated QC &amp; Test Frameworks, HW/FW Bring-up &amp; Debugging, CANalyzer, Node-RED, Git</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <!-- Projects -->
+      <section id="projects" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>Projects</h2>
+            <p>Selected firmware systems, IoT builds, drivers, and interactive simulations.</p>
+          </div>
+
+          <div>
+            <div class="proj-filters" role="group" aria-label="Filter projects">
+              <button class="proj-filter active" type="button" data-filter="all">All</button>
+              <button class="proj-filter" type="button" data-filter="firmware">Firmware &amp; Drivers</button>
+              <button class="proj-filter" type="button" data-filter="iot">IoT &amp; Protocols</button>
+              <button class="proj-filter" type="button" data-filter="lab">Hardware &amp; Sims</button>
+            </div>
+
+            <div class="proj-rows">
+              <article class="proj-row no-thumb" data-category="firmware iot">
+                <div class="proj-year">2019</div>
+                <div>
+                  <h3 class="proj-title">FOTA System</h3>
+                  <p class="proj-desc">
+                    Over-the-air firmware update architecture linking C embedded agents with Node-RED, Shell, and JS
+                    deployment orchestration.
+                  </p>
+                  <div class="proj-meta"><span>C • Node-RED • Shell • JS</span></div>
+                </div>
+              </article>
+
+              <article class="proj-row no-thumb" data-category="iot">
+                <div class="proj-year">2018</div>
+                <div>
+                  <h3 class="proj-title">LoRaWAN Ecosystem</h3>
+                  <p class="proj-desc">
+                    End-to-end LoRaWAN node firmware in C paired with server-side telemetry validation for concurrency
+                    and packet integrity.
+                  </p>
+                  <div class="proj-meta"><span>C • LoRaWAN</span></div>
+                </div>
+              </article>
+
+              <article class="proj-row no-thumb" data-category="firmware iot">
+                <div class="proj-year">2018</div>
+                <div>
+                  <h3 class="proj-title">Smart Street Lighting</h3>
+                  <p class="proj-desc">
+                    Connected street lighting controller built in C on STM32 for automated switching and telemetry.
+                  </p>
+                  <div class="proj-meta"><span>C • STM32</span></div>
+                </div>
+              </article>
+
+              <article class="proj-row no-thumb" data-category="iot firmware">
+                <div class="proj-year">2018</div>
+                <div>
+                  <h3 class="proj-title">Wi-Fi &amp; LoRa IR Controller</h3>
+                  <p class="proj-desc">
+                    Dual-radio embedded bridge combining STM32 and ESP hardware over Wi-Fi and LoRa with IR actuation.
+                  </p>
+                  <div class="proj-meta"><span>C • STM32 • ESP</span></div>
+                </div>
+              </article>
+
+              <article class="proj-row" data-category="firmware lab">
+                <div class="proj-year">2017</div>
+                <div>
+                  <h3 class="proj-title">TFT-LCD Text Drivers for PIC18</h3>
+                  <p class="proj-desc">
+                    Bare-metal C display driver and font rendering library written from scratch for PIC18
+                    microcontrollers.
+                  </p>
+                  <div class="proj-meta"><span>C • PIC18</span></div>
+                </div>
+                <img class="proj-thumb" src="assets/img/portfolio/tft_lcd.png" alt="TFT LCD driver output" />
+              </article>
+
+              <article class="proj-row no-thumb" data-category="lab">
+                <div class="proj-year">P5.js</div>
+                <div>
+                  <h3 class="proj-title">Tapered Resistor &amp; Battery Discharge Curve Simulation</h3>
+                  <p class="proj-desc">
+                    Interactive P5.js visualization exploring tapered graphite resistor physics and battery discharge
+                    curves for Beyond Breadboard episodes.
+                  </p>
+                  <div class="proj-meta">
+                    <span>P5.js • JavaScript</span>
+                    <a href="tempprofile/index.html" target="_blank" rel="noopener">Open interactive sketch ↗</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="proj-row" data-category="lab firmware">
+                <div class="proj-year">2016</div>
+                <div>
+                  <h3 class="proj-title">Railway Track Defect Monitoring</h3>
+                  <p class="proj-desc">
+                    Sensor-based track inspection prototype pairing embedded C acquisition with MATLAB signal analysis.
+                  </p>
+                  <div class="proj-meta"><span>MATLAB • C</span></div>
+                </div>
+                <img class="proj-thumb" src="assets/img/portfolio/simple-pcb.JPG" alt="Custom hardware PCB" />
+              </article>
+
+              <article class="proj-row" data-category="iot lab">
+                <div class="proj-year">2017</div>
+                <div>
+                  <h3 class="proj-title">Non-Invasive Power Meter &amp; nRF24L01 Mesh</h3>
+                  <p class="proj-desc">
+                    AC power measurement using a non-invasive current sensor and multi-node nRF24L01 home automation
+                    network.
+                  </p>
+                  <div class="proj-meta">
+                    <span>C • nRF24L01 • Current Sensing</span>
+                    <a href="blog.html#one">Notes →</a>
+                  </div>
+                </div>
+                <img class="proj-thumb" src="assets/img/portfolio/microcontroller.JPG" alt="Microcontroller bench" />
+              </article>
+
+              <article class="proj-row" data-category="lab">
+                <div class="proj-year">2016–18</div>
+                <div>
+                  <h3 class="proj-title">MPU-6050 Quadcopter &amp; Early Lab Archive</h3>
+                  <p class="proj-desc">
+                    Auto-leveling quadcopter built on Arduino Uno + MPU-6050, plus OpenCV intrusion tracking and early
+                    undergraduate hardware builds.
+                  </p>
+                  <div class="proj-meta">
+                    <span>Arduino • MPU-6050 • OpenCV</span>
+                    <a href="blog.html">Full archive →</a>
+                  </div>
+                </div>
+                <img class="proj-thumb" src="assets/img/portfolio/drone.jpg" alt="Quadcopter build" />
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- YouTube: Beyond Breadboard -->
+      <section id="youtube" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>YouTube</h2>
+            <p>Bench videos, teardowns, and electronics experiments.</p>
+          </div>
+
+          <div class="yt-box">
+            <div>
+              <h3>Beyond Breadboard (<a href="https://www.youtube.com/@samineni100" target="_blank" rel="noopener">@samineni100</a>)</h3>
+              <p>
+                My channel where I share hands-on embedded engineering, microcontroller deep dives, tool teardowns, and
+                curious electronics experiments outside of day-to-day product work.
+              </p>
+              <ul class="yt-list">
+                <li>ESP32 &amp; STM32 architecture, firmware, and FOTA deep dives</li>
+                <li>DIY physics &amp; electronics experiments (like graphite potentiometers)</li>
+                <li>Hardware tool unboxings and bench teardowns</li>
+                <li>P5.js simulations visualizing how everyday hardware behaves</li>
+              </ul>
+              <a class="btn-ink" href="https://www.youtube.com/@samineni100" target="_blank" rel="noopener">
+                Watch on YouTube (@samineni100) ↗
+              </a>
+            </div>
+
+            <div class="yt-media">
+              <img src="assets/img/portfolio/logo_bbb.jpg" alt="Beyond Breadboard logo" />
+              <div class="yt-media-cap">youtube.com/@samineni100</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Education & Publications -->
+      <section id="research" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>Education &amp; Papers</h2>
+            <p>Graduate focus in E-Mobility and published work in IoT &amp; ML.</p>
+          </div>
+
+          <div>
+            <div class="edu-rows">
+              <div class="edu-row current">
+                <div class="edu-year">2025 – Present</div>
+                <div>
+                  <div class="edu-deg">Executive M.Tech in E-Mobility</div>
+                  <div class="edu-inst">Indian Institute of Technology (IIT) Madras, Tamil Nadu</div>
+                </div>
+              </div>
+              <div class="edu-row">
+                <div class="edu-year">2014 – 2018</div>
+                <div>
+                  <div class="edu-deg">B.Tech in Electronics and Communications Engineering</div>
+                  <div class="edu-inst">NIIT University, Rajasthan</div>
+                </div>
+              </div>
+            </div>
+
+            <ol class="pub-list">
+              <li class="pub-item">
+                <span class="pub-num">[1]</span>
+                <div>
+                  <a href="http://ieeexplore.ieee.org/document/7899537/" target="_blank" rel="noopener">
+                    Performance Enhancement and IoT Based Monitoring for Smart Home
+                  </a>
+                  — Comparative evaluation of MQTT, HTTP, and CoAP protocols on Raspberry Pi &amp; Arduino/nRF nodes.
+                  (<a href="work01.html#one">Abstract</a>)
+                  <span class="pub-venue">IEEE Xplore • ICOIN 2017, Danang, Vietnam</span>
+                </div>
+              </li>
+              <li class="pub-item">
+                <span class="pub-num">[2]</span>
+                <div>
+                  <a href="work01.html#three">Machine Learning Based Cloud Integrated Farming</a> — Sensor-driven
+                  micro-farming bot combining OpenCV weed detection and Bayesian estimation.
+                  <span class="pub-venue">ACM • ICMLSC 2017, Ho Chi Minh City, Vietnam</span>
+                </div>
+              </li>
+              <li class="pub-item">
+                <span class="pub-num">[3]</span>
+                <div>
+                  <a href="work01.html#two">Data Analytics Based Driver Assistance System in Vehicular Ad-Hoc Networks</a>
+                  — VANET-cloud telemetry for speed, lane, and emergency monitoring.
+                  <span class="pub-venue">ICMLSC 2017, Ho Chi Minh City, Vietnam</span>
+                </div>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contact -->
+      <section id="contact" class="section">
+        <div class="container section-grid">
+          <div class="section-label">
+            <h2>Contact</h2>
+            <p>Bengaluru, India</p>
+          </div>
+
+          <div class="contact-grid">
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Email</div>
+                <a href="mailto:rohit7svp@gmail.com">rohit7svp@gmail.com</a>
+              </div>
+              <button
+                id="copy-email-btn"
+                class="copy-btn"
+                type="button"
+                data-email="rohit7svp@gmail.com"
+              >
+                Copy
+              </button>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Phone</div>
+                <a href="tel:+917737292776">+91 7737292776</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">LinkedIn</div>
+                <a href="https://www.linkedin.com/in/rohitsam" target="_blank" rel="noopener">linkedin.com/in/rohitsam</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">GitHub</div>
+                <a href="https://github.com/rohitsam" target="_blank" rel="noopener">github.com/rohitsam</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">YouTube</div>
+                <a href="https://www.youtube.com/@samineni100" target="_blank" rel="noopener">youtube.com/@samineni100</a>
+              </div>
+            </div>
+
+            <div class="contact-row">
+              <div>
+                <div class="contact-k">Resume</div>
+                <a
+                  href="assets/Rohith%20Samineni%20-%20Senior%20Firmware%20Engineer%20Resume.pdf"
+                  target="_blank"
+                  rel="noopener"
+                >
+                  Senior Firmware Engineer (PDF)
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <span>Rohith Samineni — Bengaluru, India</span>
+        <span>rohitsam.github.io</span>
+      </div>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+    <script src="assets/js/portfolio.js"></script>
   </body>
 </html>
